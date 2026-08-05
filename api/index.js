@@ -472,7 +472,8 @@ if (!process.env.NETLIFY && !process.env.LAMBDA_TASK_ROOT && !process.env.VERCEL
   startServer();
 }
 // Annotate the CommonJS export names for ESM import in node:
-0 && (module.exports = {
-  app
-});
+module.exports = (req, res) => {
+  app(req, res);
+};
+
 //# sourceMappingURL=server.cjs.map
