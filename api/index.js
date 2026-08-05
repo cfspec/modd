@@ -468,7 +468,7 @@ async function startServer() {
     console.log(`Server running on http://0.0.0.0:${PORT}`);
   });
 }
-if (!process.env.NETLIFY && !process.env.LAMBDA_TASK_ROOT) {
+if (!process.env.NETLIFY && !process.env.LAMBDA_TASK_ROOT && !process.env.VERCEL) {
   startServer();
 }
 // Annotate the CommonJS export names for ESM import in node:
